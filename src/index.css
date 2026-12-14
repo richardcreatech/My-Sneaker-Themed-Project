@@ -3542,6 +3542,7 @@ a {
 }
 
 .controls_text h1 {
+   font-family: "Outfit", sans-serif;
   font-weight: 500;
   font-size: 34px;
   margin: 0 0 6px;
@@ -3549,13 +3550,14 @@ a {
 }
 
 .controls_text p {
+   font-family: "Outfit", sans-serif;
   margin: 0;
   color: var(--text-muted);
   font-size: 14px;
 }
 
 .createcollection {
-  font-family: "Inter", sans-serif;
+  font-family: "Outfit", sans-serif;
   font-weight: 500;
   font-size: 14px;
   color: #1c1b19;
@@ -3664,6 +3666,7 @@ a {
 }
 
 .collection_category_tag {
+   font-family: "Outfit", sans-serif;
   position: absolute;
   top: 10px;
   left: 10px;
@@ -3690,6 +3693,7 @@ a {
 }
 
 .collection_description_overlay p {
+  font-family: "Outfit", sans-serif;
   margin: 0;
   font-size: 13px;
   line-height: 1.5;
@@ -3704,13 +3708,15 @@ a {
 }
 
 .collection_meta h3 {
-  font-family: "Fraunces", serif;
+  /* font-family: "Fraunces", serif; */
+  font-family: "Outfit", sans-serif;
   font-weight: 500;
   font-size: 17px;
   margin: 0;
 }
 
 .collection_price {
+   font-family: "Outfit", sans-serif;
   font-size: 13px;
   color: var(--text-muted);
   white-space: nowrap;
