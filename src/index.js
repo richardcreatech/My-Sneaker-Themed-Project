@@ -12,11 +12,11 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 const allowedOrigins = [
-  // process.env.FRONTEND_URL,
-  // process.env.FRONTEND_URL_PROD,
-  // "http://localhost:5173",
-  // "http://127.0.0.1:5173",
-  // "http://127.0.0.1:5173",
+  process.env.FRONTEND_URL,
+  process.env.FRONTEND_URL_PROD,
+  "http://localhost:5173",
+  "http://127.0.0.1:5173",
+  "http://127.0.0.1:5173",
  "https://my-sneaker-themed-project.vercel.app"
 ].filter(Boolean);
 
