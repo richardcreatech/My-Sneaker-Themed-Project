@@ -1,4 +1,4 @@
-export const API_BASE_URL = "https://my-sneaker-backend.onrender.com";
+export const API_BASE_URL = "https://sneaker-backend-rho.vercel.app";
 
 export const apiFetch = (url, options = {}) =>
   fetch(url, {
